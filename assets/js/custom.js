@@ -313,10 +313,10 @@ function submitForm(event, formName) {
 
 /* Extracted from index.html */
 $(window).on("load", function () {
-    // Wait for 6 seconds (6000 milliseconds) after the page has loaded
+    // Wait for 8 seconds (8000 milliseconds) after the page has loaded
     setTimeout(function () {
         $("#autoPopup").modal("show");
-    }, 6000);
+    }, 8000);
 });
 
 $(document).ready(function () {

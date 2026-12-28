@@ -89,7 +89,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         "email"        => $safe_email,
         "phone"        => "'" . $safe_phone,
         "source"       => "Not Specified",
-        "project"      => "Swastik Ekam - Bhandup Commercial Website",
+        "project"      => "Swastik Ekam Commercial by Swastik Realty - Bhandup West, Mumbai",
         "time_to_call" => $safe_time,
         "message"      => $safe_message,
         "submitted_at" => date("Y-m-d H:i:s")
@@ -133,7 +133,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             $mail->addAddress('thegrowthmonks@gmail.com');
 
             $mail->isHTML(true);
-            $mail->Subject = 'New Lead - Swastik Ekam (Bhandup Commercial)';
+            $mail->Subject = 'New Lead - Swastik Ekam Commercial by Swastik Realty (Bhandup West)';
             $mail->Body = "
                 <h2>New Lead Submission</h2>
                 <p><strong>Name:</strong> {$safe_name}</p>
@@ -141,7 +141,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 <p><strong>Phone:</strong> {$safe_phone}</p>
                 <p><strong>Best Time To Call:</strong> {$safe_time}</p>
                 <p><strong>Message:</strong> {$safe_message}</p>
-                <p><strong>Source:</strong> Swastik Ekam - Bhandup Commercial Website</p>
+                <p><strong>Source:</strong> Swastik Ekam Commercial by Swastik Realty - Bhandup West, Mumbai</p>
             ";
 
             $mail->send();
@@ -157,7 +157,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     if (!$email_sent) {
         // Fallback to standard PHP mail()
         $to = "salesconnect.teambb@gmail.com, thegrowthmonks@gmail.com";
-        $subject = "New Lead - Swastik Ekam (Bhandup Commercial)";
+        $subject = "New Lead - Swastik Ekam Commercial by Swastik Realty (Bhandup West)";
         $message = "
             <h2>New Lead Submission</h2>
             <p><strong>Name:</strong> {$safe_name}</p>
